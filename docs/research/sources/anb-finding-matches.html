@@ -1,0 +1,104 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="There are a number of ways to find matches in Analyst's Notebook, so it is useful to understand when a particular feature might be suitable for the needs of your investigation."><title>Finding matches</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="untitled2"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a><ul><li><a href="anb_licensing.html">Licensing information</a></li><li><a href="contacting_support.html">Contacting i2 Support</a></li><li><a href="anb_get_started.html">Getting started with Analyst's Notebook</a></li><li><a href="items.html">Analyst's Notebook data</a></li><li><a href="charts.html">Charts</a></li><li><a href="adding_information_to_a_chart.html">Add information to a chart</a></li><li><a href="working_with_the_information_store.html">Working with i2 Analyze</a></li><li><a href="databases_and_datasources.html">Add data from data sources</a></li><li><a href="detect_and_resolve_duplicate_data.html">Detect and resolve duplicate data</a><ul><li><a href="resolve_duplicate_data.html">Resolve duplicate data that you identify</a></li><li class="active"><a href="finding_matches.html">Finding matches</a></li><li><a href="find_matching_entities.html">Find matching entities</a></li><li><a href="find_matching_records.html">Find matching records</a></li><li><a href="copy_paste.html">Copy and paste</a></li></ul></li><li><a href="analytical_chart_layouts.html">Analytical chart layouts</a></li><li><a href="searching_your_chart.html">Search for information</a></li><li><a href="find_networks.html">Find networks</a></li><li><a href="highlight_items.html">Highlight chart items</a></li><li><a href="mapping_chart_items.html">Mapping chart items</a></li><li><a href="different_formats_for_coordinates.html">Supported coordinate formats</a></li><li><a href="listing_the_contents.html">List the contents of your chart</a></li><li><a href="statistical_views_of_chart_data.html">Statistical views of chart data</a></li><li><a href="time_wheel.html">Working with the Time Wheel</a></li><li><a href="activity_view_investigate.html">Investigate item activity</a></li><li><a href="about_conditional_formatting.html">Conditional formatting</a></li><li><a href="about_social_network_analysis.html">Social Network Analysis</a></li><li><a href="focus_on_items_of_interest.html">Focus on items of interest</a></li><li><a href="modify_item_appearance.html">Modify item appearance</a></li><li><a href="arrange_items.html">Arrange items</a></li><li><a href="prepare_chart_for_distribution.html">Prepare a chart for publication</a></li><li><a href="present_and_distribute_charts.html">Present and publish charts</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="customize_anb.html">Customize Analyst's Notebook</a></li><li><a href="glossary.html">Glossary</a></li></ul></li><li><a href="anb_using.html">Using companion i2 software</a></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Finding matches</h1>
+    
+    <div class="body conbody"><p class="shortdesc">There are a number of ways to find matches in Analyst's Notebook, so it is useful to
+        understand when a particular feature might be suitable for the needs of your
+        investigation.</p>
+        <section class="section" id="untitled2__section_ewn_jyt_cxb"><h2 class="title sectiontitle">Find matching entities</h2>
+            
+            <div class="p">
+                <ul class="ul" id="untitled2__ul_q4h_lk1_dxb">
+                    <li class="li">Is available to use in Analyst's Notebook, whether is it connected or
+                        not.</li>
+                    <li class="li">Works with entity chart items.</li>
+                    <li class="li">Finds matches by examining item Property values. The Properties of entities
+                        with data records are automatically populated by the appropriate data record
+                        property values.</li>
+                    <li class="li">Finds matches using pre-defined algorithms, not rules created by the
+                        user.</li>
+                    <li class="li">Presents matching entities in a Matched Set panel. Members of the selected
+                        set are displayed in a diagram and given a score to indicate the strength of
+                        the entity match. A Card containing a summary of the match is displayed when
+                        the link is clicked.</li>
+                    <li class="li">Users can choose to Merge the entities or add a link to connect the matching
+                        entities on the chart.  </li>
+                </ul>
+            </div>
+            <p class="p">You should use <span class="keyword wintitle">Find Matching Entities</span> when your chart contains
+                just Analyst's Notebook entities, or a combination of these and i2 Analyze entity
+                records. Although <span class="keyword wintitle">Find Matching Records</span> is available, only i2
+                Analyze entity records on the chart are compared with each other. The other chart
+                entities are not considered in the search. For more information, see <a class="xref" href="find_matching_entities.html" title="The Find Matching Entities feature helps you identify matching entities on the chart, inspect the results and resolve the potential matches.">Find matching entities</a>.</p>
+        </section>
+        <section class="section" id="untitled2__section_und_yh5_cxb"><h2 class="title sectiontitle">Find matching records</h2>
+            
+            <div class="p">
+                <ul class="ul" id="untitled2__ul_hx3_dgb_dxb">
+                    <li class="li">Is available to use in Analyst's Notebook when connected to an i2 Online
+                        service, an Analysis Hub, or Analysis Studio deployment.</li>
+                    <li class="li">Works with data records contained in Entity and Link chart items.</li>
+                    <li class="li">Finds matches by examining data record Property values.</li>
+                    <li class="li">Finds matches using Match Rules. There are a common set of rules defined by
+                        the system administrator and users can create their own rules. Users can
+                        choose to activate all, none or some rules. The system rules cannot be
+                        edited or deleted.</li>
+                    <li class="li">Users can choose to Unite or Merge entity records, this is configured in the
+                        Find Matching Records <span class="keyword wintitle">Options</span> dialog.  The Merge
+                        Records option can also be used to merge links between the same end
+                        records.</li>
+                </ul>
+            </div>
+            <p class="p">You should use <span class="keyword wintitle">Find Matching Records</span> when you are working with
+                i2 Analyze entity and link records. For more information, see <a class="xref" href="find_matching_records.html" title="Sometimes your charts can contain multiple records that represent the same real-world objects and relationships. The Find Matching Records feature in Analyst's Notebook helps you to identify potential matches and reduce the number of matching i2 Analyze records. This means you can keep key information together, uncover new connections and minimize duplication on your chart.">Find matching records</a>.</p>
+        </section>
+    </div>
+<nav role="navigation" class="related-links"><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="detect_and_resolve_duplicate_data.html" title="To ensure that the quality of your analysis is not compromised by duplicate data, you can search for entities on the charting surface that might represent the same real world object. Analyst's Notebook provides a number of tools to help detect and resolve any duplication without the loss of critical data.">Detect and resolve duplicate data</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

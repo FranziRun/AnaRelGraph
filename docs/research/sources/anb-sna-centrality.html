@@ -1,0 +1,62 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-us"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="A highly centralized network is dominated by one person who controls information flow. A less centralized network has no single point of failure. People can still pass on information even if some communication channels are blocked."><title>Centrality and centrality measures</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="aboutcentralityandcentralitymeasures"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.0.2<span class=version>Mature</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a><ul><li><a href="anb_licensing.html">Licensing information</a></li><li><a href="contacting_support.html">Contacting i2 Support</a></li><li><a href="items.html">Analyst's Notebook data</a></li><li><a href="charts.html">Charts</a></li><li><a href="adding_information_to_a_chart.html">Add information to a chart</a></li><li><a href="working_with_the_information_store.html">Working with i2 Analyze</a></li><li><a href="databases_and_datasources.html">Add data from data sources</a></li><li><a href="detect_and_resolve_duplicate_data.html">Detect and resolve duplicate data</a></li><li><a href="analytical_chart_layouts.html">Analytical chart layouts</a></li><li><a href="searching_your_chart.html">Search for information</a></li><li><a href="find_networks.html">Find networks</a></li><li><a href="highlight_items.html">Highlight chart items</a></li><li><a href="mapping_chart_items.html">Map chart items</a></li><li><a href="different_formats_for_coordinates.html">Supported coordinate formats</a></li><li><a href="listing_the_contents.html">List the contents of your chart</a></li><li><a href="statistical_views_of_chart_data.html">Statistical views of chart data</a></li><li><a href="time_wheel.html">Working with the Time Wheel</a></li><li><a href="activity_view_investigate.html">Investigate item activity</a></li><li><a href="about_conditional_formatting.html">Conditional formatting</a></li><li><a href="about_social_network_analysis.html">Social Network Analysis</a><ul><li class="active"><a href="sna_centrality.html">Centrality and centrality measures</a><ul><li><a href="about_betweenness.html">Betweenness</a></li><li><a href="about_link_betweenness.html">Link betweenness</a></li><li><a href="about_closeness.html">Closeness</a></li><li><a href="about_degree.html">Degree</a></li><li><a href="about_eigenvector.html">Eigenvector</a></li><li><a href="about_link_direction.html">Link direction</a></li><li><a href="about_link_weightings.html">Link weightings </a></li><li><a href="about_k_core.html">K-Core</a></li></ul></li><li><a href="setting_centrality_measures.html">Setting clustering and centrality measures</a></li><li><a href="selecting_centrality_measures.html">Selecting centrality measures</a></li><li><a href="adding_link_weightings.html">Adding link weightings</a></li></ul></li><li><a href="focus_on_items_of_interest.html">Focus on items of interest</a></li><li><a href="modify_item_appearance.html">Modify item appearance</a></li><li><a href="arrange_items.html">Arrange items</a></li><li><a href="prepare_chart_for_distribution.html">Prepare a chart for publication</a></li><li><a href="present_and_distribute_charts.html">Present and publish charts</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="customize_anb.html">Customize Analyst's Notebook</a></li><li><a href="glossary.html">Glossary</a></li></ul></li><li><a href="anb_using.html">Using companion i2 software</a></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+<h1 class="title topictitle1" id="ariaid-title1">Centrality and centrality measures</h1>
+
+<div class="body conbody"><p class="shortdesc">A highly centralized network is dominated by one person
+who controls information flow. A less centralized network has no single
+point of failure. People can still pass on information even if some
+communication channels are blocked.</p>
+<p class="p"><span class="ph">Analyst's Notebook</span> calculates betweenness, closeness, degree, and
+eigenvector centrality measures to provide different perspectives on the social relationships within
+the network. You can also influence the centrality measures by taking into account the direction of
+links and the weightings that are applied to them.</p>
+</div>
+<nav role="navigation" class="related-links"><ul class="ullinks"><li class="link ulchildlink"><strong><a href="about_betweenness.html">Betweenness</a></strong><br>Betweenness centrality measures the number of paths that pass through each entity. </li><li class="link ulchildlink"><strong><a href="about_link_betweenness.html">Link betweenness</a></strong><br>Link betweenness centrality measures the number of paths that pass through each link. </li><li class="link ulchildlink"><strong><a href="about_closeness.html">Closeness</a></strong><br>Closeness centrality measures the proximity of an entity to the other entities in the social network. </li><li class="link ulchildlink"><strong><a href="about_degree.html">Degree</a></strong><br>Degree centrality measures how connected an entity is by counting the number of direct links each entity has to others in the network. </li><li class="link ulchildlink"><strong><a href="about_eigenvector.html">Eigenvector</a></strong><br>Eigenvector measures how connected an entity is and how much direct influence it might have over other connected entities in the network. </li><li class="link ulchildlink"><strong><a href="about_link_direction.html">Link direction</a></strong><br>Directed links can be considered as centrality measures. A link with arrows added to it represents the directed flow of information between entities; either in a single direction or in both directions. This measure might have an important bearing on how quickly information is passed from one part of the network to another. For example, a person might receive information from many others in the network but send information only to a select few. The centrality measures for an entity where information is channeled in both directions is higher than the measures for an entity through which information is channeled one way.</li><li class="link ulchildlink"><strong><a href="about_link_weightings.html">Link weightings</a></strong><br>Not all relationships in a network are equal. For example, the link between two people, that are connected through a family relationship might be stronger than a link between two business associates. </li><li class="link ulchildlink"><strong><a href="about_k_core.html">K-Core</a></strong><br>Coreness is a measure that can help identify tightly interlinked groups within a network. A k-core is a maximal group of entities, all of which are connected to at least <var class="keyword varname">k</var> other entities in the group. </li></ul><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="about_social_network_analysis.html" title="You can examine group structures and communication flows within a network chart by focusing on the relationships that exist between entities. This type of analysis is called social network analysis.">Social Network Analysis</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

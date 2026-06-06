@@ -1,0 +1,121 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-us"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Use the Find Text window to find chart items which contain particular text. This tool is useful for analysis. For example, to find all the items that contain a particular street name, or a reference to a certain organization, or a phone number with a specific area code."><title>Searching items</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="searching_items"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a></li><li><a href="anb_using.html">Using companion i2 software</a><ul><li><a href="welcome_to_analyst_s_notebook_esri__edition.html">Using i2 Analyst's Notebook Connector for Esri</a></li><li><a href="anb_insights_intro.html">i2 Insights</a></li><li><a href="anb_overwatch_intro.html">i2 Overwatch</a></li><li><a href="anb_overwatch_tile_server.html">Deploying a local map server</a></li><li><a href="welcome_to_analyst_s_notebook_esri__edition.html">Using i2 Analyst's Notebook Connector for Esri</a></li><li><a href="chart_reader_cr.html">Using Chart Reader</a><ul><li><a href="viewing_charts_cr.html">Viewing charts</a></li><li><a href="chart_items.html">Chart items</a><ul><li><a href="background_items.html">Background items</a></li><li><a href="selecting_items.html">Selecting items</a></li><li><a href="showing_item_properties.html">Showing item properties</a></li><li class="active"><a href="searching_items.html">Searching items</a><ul><li><a href="regular_expressions.html">Regular expressions</a></li></ul></li></ul></li><li><a href="printing_charts_cr.html">Printing charts</a></li><li><a href="exporting_charts.html">Exporting charts</a></li></ul></li></ul></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+<h1 class="title topictitle1" id="ariaid-title1">Searching items</h1>
+
+<div class="body taskbody"><p class="shortdesc">Use the Find Text window to find chart items which contain particular text. This tool is
+useful for analysis. For example, to find all the items that contain a particular street name, or a
+reference to a certain organization, or a phone number with a specific area code.</p>
+<section class="section context"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+<div class="p">You define:<ul class="ul">
+<li class="li">The text to be searched for (the search pattern) </li>
+<li class="li">The items and which parts of items to search </li>
+<li class="li">The behavior on finding a match </li>
+</ul></div>
+</section>
+<section><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="ol steps"><li class="li step stepexpand"><span class="ph cmd">Open the Find Text window: </span><ul class="ul choices">
+<li class="li choice">Click <span class="ph uicontrol">Find Text</span>.</li>
+<li class="li choice">Select <span class="ph uicontrol">Edit</span>
+                        <strong class="ph b">&gt;</strong>
+                        <span class="ph uicontrol">Find Text</span>.</li>
+</ul></li><li class="li step stepexpand"><span class="ph cmd">Type the text to search for, and the type of search to use.</span><table border="1" frame="hsides" rules="rows" cellpadding="4" cellspacing="0" summary="" class="simpletable choicetable choicetableborder"><colgroup><col style="width:50%"><col style="width:50%"></colgroup><thead><tr class="sthead chhead"><th scope="col" class="stentry choptionhd" style="vertical-align:bottom;text-align:left;">Option</th><th scope="col" class="stentry chdeschd" style="vertical-align:bottom;text-align:left;">Description</th></tr></thead><tbody><tr class="strow chrow">
+<th style="vertical-align:top;" scope="row" class="stentry choption">Complex Searching</th>
+<td style="vertical-align:top;" class="stentry chdesc">You can enhance your search by including regular expressions, or wild card characters. For
+more information about regular expressions, see <a class="xref" href="regular_expressions.html" title="Regular expressions provide a way to search for a general pattern of text rather than a specific piece of text. For example, you use a regular expression to search for license plates. The search might be based on a partial sighting, that is you know some but not all of the required characters.">Regular expressions</a></td>
+</tr><tr class="strow chrow">
+<th style="vertical-align:top;" scope="row" class="stentry choption">Find Items Not Matching</th>
+<td style="vertical-align:top;" class="stentry chdesc">Searches for items that do not contain the text.</td>
+</tr><tr class="strow chrow">
+<th style="vertical-align:top;" scope="row" class="stentry choption">Search Cards</th>
+<td style="vertical-align:top;" class="stentry chdesc">Search for text in cards. Select the required card options in the Coverage area.</td>
+</tr></tbody></table></li><li class="li step stepexpand"><span class="ph cmd">Select the Search Area. You can specify:</span><div class="itemgroup info">
+<ul class="ul">
+<li class="li">Whether to search for text on entities, links, or entities or both. </li>
+<li class="li">To include hidden chart items in the search select <span class="ph uicontrol">Reveal Hidden</span>. </li>
+<li class="li">To apply the search only to the chart items currently selected, select <span class="ph uicontrol">Selection
+Only</span>. </li>
+</ul>
+</div></li><li class="li step stepexpand"><span class="ph cmd">Select the item elements that you want to search in the Coverage area.</span></li><li class="li step stepexpand"><span class="ph cmd">In the Action area, specify the action you want to perform on the items found:</span><div class="itemgroup info">
+<table class="table" id="searching_items__table_k5s_1mb_l4b"><caption></caption><colgroup><col><col></colgroup><tbody class="tbody">
+<tr class="row">
+<td class="entry">Edit First</td>
+<td class="entry">Opens the Item Properties window for the first matching item at the page that contains the
+search pattern. The text is highlighted. Press the F3 key to find any further matches within this
+item and then move to the next item. Alternatively, close the Item Properties window and use
+<span class="ph uicontrol">Find Next Text</span> to find the next matching item.</td>
+</tr>
+<tr class="row">
+<td class="entry">Select First</td>
+<td class="entry">Selects the first item found which contains the search pattern. Press the F3 key or use
+<span class="ph uicontrol">Find Next Text</span> to find the next matching item.</td>
+</tr>
+<tr class="row">
+<td class="entry">Select All</td>
+<td class="entry">Selects all the items which contain the search pattern.</td>
+</tr>
+<tr class="row">
+<td class="entry">Add to Selection</td>
+<td class="entry">Adds any matching items to the current selection. Only available when items are selected on
+the chart.</td>
+</tr>
+<tr class="row">
+<td class="entry">Remove from Selection</td>
+<td class="entry">Removes any matching items from the current selection. Only available when items are selected
+on the chart.</td>
+</tr>
+<tr class="row">
+<td class="entry">Select Sibling Links</td>
+<td class="entry">Selects all the links between 2 entities when 1 link matches. Only available when
+<span class="ph uicontrol">Select First</span> or <span class="ph uicontrol">Select All</span> is selected.</td>
+</tr>
+</tbody></table>
+</div></li></ol></section>
+</div>
+<nav role="navigation" class="related-links"><ul class="ullinks"><li class="link ulchildlink"><strong><a href="regular_expressions.html">Regular expressions</a></strong><br>Regular expressions provide a way to search for a general pattern of text rather than a specific piece of text. For example, you use a regular expression to search for license plates. The search might be based on a partial sighting, that is you know some but not all of the required characters.</li></ul><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="chart_items.html" title="A chart item is a graphical piece of information placed on the chart. There are two main sorts of chart items, entities and links.">Chart items</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-us"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="To find a connecting network, Analyst's Notebook combines the shortest paths between pairs of required entities until a connecting network is produced."><title>Search process</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="find_connecting_network_process"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a><ul><li><a href="anb_licensing.html">Licensing information</a></li><li><a href="contacting_support.html">Contacting i2 Support</a></li><li><a href="anb_get_started.html">Getting started with Analyst's Notebook</a></li><li><a href="items.html">Analyst's Notebook data</a></li><li><a href="charts.html">Charts</a></li><li><a href="adding_information_to_a_chart.html">Add information to a chart</a></li><li><a href="working_with_the_information_store.html">Working with i2 Analyze</a></li><li><a href="databases_and_datasources.html">Add data from data sources</a></li><li><a href="detect_and_resolve_duplicate_data.html">Detect and resolve duplicate data</a></li><li><a href="analytical_chart_layouts.html">Analytical chart layouts</a></li><li><a href="searching_your_chart.html">Search for information</a></li><li><a href="find_networks.html">Find networks</a><ul><li><a href="find_connecting_network.html">Find a connecting network</a><ul><li><a href="exclusions.html">Exclusions</a></li><li><a href="setting_up_and_running_a_search.html">Configuring and running a search</a><ul><li class="active"><a href="find_connecting_network_process.html">Search process</a></li></ul></li><li><a href="refining_the_search.html">Refining the search</a></li><li><a href="formatting_a_network.html">Formatting search results</a></li></ul></li><li><a href="searching_for_paths_between_two_items.html">Searching for paths between two items</a></li><li><a href="list_items_sort.html">Listing linked entities</a></li><li><a href="find_linked.html">Finding items linked to a selection</a></li><li><a href="searching_for_clusters.html">Searching for clusters of entities</a></li></ul></li><li><a href="highlight_items.html">Highlight chart items</a></li><li><a href="mapping_chart_items.html">Mapping chart items</a></li><li><a href="different_formats_for_coordinates.html">Supported coordinate formats</a></li><li><a href="listing_the_contents.html">List the contents of your chart</a></li><li><a href="statistical_views_of_chart_data.html">Statistical views of chart data</a></li><li><a href="time_wheel.html">Working with the Time Wheel</a></li><li><a href="activity_view_investigate.html">Investigate item activity</a></li><li><a href="about_conditional_formatting.html">Conditional formatting</a></li><li><a href="about_social_network_analysis.html">Social Network Analysis</a></li><li><a href="focus_on_items_of_interest.html">Focus on items of interest</a></li><li><a href="modify_item_appearance.html">Modify item appearance</a></li><li><a href="arrange_items.html">Arrange items</a></li><li><a href="prepare_chart_for_distribution.html">Prepare a chart for publication</a></li><li><a href="present_and_distribute_charts.html">Present and publish charts</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="customize_anb.html">Customize Analyst's Notebook</a></li><li><a href="glossary.html">Glossary</a></li></ul></li><li><a href="anb_using.html">Using companion i2 software</a></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+<h1 class="title topictitle1" id="ariaid-title1">Search process</h1>
+
+<div class="body conbody"><p class="shortdesc">To find a connecting network, <span class="ph">Analyst's Notebook</span> combines the
+shortest paths between pairs of required entities until a connecting network is
+produced.</p>
+<section class="section"><h2 class="title sectiontitle">Process</h2>
+
+<div class="p">When you search for a connecting network, <span class="ph">Analyst's Notebook</span> finds the
+shortest paths between pairs of required entities. Then, <span class="ph">Analyst's Notebook</span>
+gives each path a value. Direct links between required entities have maximum value. The value of an
+indirect path is determined by the following characteristics:<ul class="ul">
+<li class="li">The number of its intermediate entities that are shared with other shortest paths.</li>
+<li class="li">The number of other shortest paths that pass through those shared intermediate entities.</li>
+</ul></div>
+<p class="p">To construct the connecting network, the highest value paths are added to the result. If the
+result contains all required entities, the process ends. Otherwise, the next highest value paths are
+added until a network that joins all the required entities is produced.</p>
+<p class="p">This process ensures that the resulting network contains intermediate entities that are on the
+greatest number of shortest paths between required entities, which helps you to identify important
+intermediaries in the network. Where several shortest paths exist between a pair of required
+entities, this process also ensures that the path with the most highly connected intermediate
+entities is added to the network.</p>
+</section>
+<section class="section"><h2 class="title sectiontitle">Example</h2><p class="p">The following diagram depicts a connecting network on a chart
+surface. Required entities are colored red. Intermediate entities, and links in the connecting
+network, are colored blue. All other items are not part of the connecting network.</p><p class="p">The chart
+contains two shortest paths between entity 1 and entity 3. The path in the connecting network
+contains an intermediate entity that is shared with the path between entity 2 and entity 3.
+</p><p class="p">Entity 3 and entity 4 are joined by their direct link.</p><img class="image" src="images/find_connecting_network_example.gif" alt="A connecting network"></section>
+</div>
+<nav role="navigation" class="related-links"><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="setting_up_and_running_a_search.html" title="To configure a search for a connecting network, add required entities and set up item type exclusions if required. The search results indicate whether a connecting network exists.">Configuring and running a search</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

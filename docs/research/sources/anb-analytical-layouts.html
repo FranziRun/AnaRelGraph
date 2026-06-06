@@ -1,0 +1,77 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-us"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Chart layouts can reveal groups and patterns in chart data. On association charts, you can identify highly connected entities and groups of entities that are interlinked. On timeline charts, you can identify groups of events that occurred close together in time."><title>Analytical chart layouts</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="concept_mtb_2vv_nr"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a><ul><li><a href="anb_licensing.html">Licensing information</a></li><li><a href="contacting_support.html">Contacting i2 Support</a></li><li><a href="anb_get_started.html">Getting started with Analyst's Notebook</a></li><li><a href="items.html">Analyst's Notebook data</a></li><li><a href="charts.html">Charts</a></li><li><a href="adding_information_to_a_chart.html">Add information to a chart</a></li><li><a href="working_with_the_information_store.html">Working with i2 Analyze</a></li><li><a href="databases_and_datasources.html">Add data from data sources</a></li><li><a href="detect_and_resolve_duplicate_data.html">Detect and resolve duplicate data</a></li><li class="active"><a href="analytical_chart_layouts.html">Analytical chart layouts</a></li><li><a href="searching_your_chart.html">Search for information</a></li><li><a href="find_networks.html">Find networks</a></li><li><a href="highlight_items.html">Highlight chart items</a></li><li><a href="mapping_chart_items.html">Mapping chart items</a></li><li><a href="different_formats_for_coordinates.html">Supported coordinate formats</a></li><li><a href="listing_the_contents.html">List the contents of your chart</a></li><li><a href="statistical_views_of_chart_data.html">Statistical views of chart data</a></li><li><a href="time_wheel.html">Working with the Time Wheel</a></li><li><a href="activity_view_investigate.html">Investigate item activity</a></li><li><a href="about_conditional_formatting.html">Conditional formatting</a></li><li><a href="about_social_network_analysis.html">Social Network Analysis</a></li><li><a href="focus_on_items_of_interest.html">Focus on items of interest</a></li><li><a href="modify_item_appearance.html">Modify item appearance</a></li><li><a href="arrange_items.html">Arrange items</a></li><li><a href="prepare_chart_for_distribution.html">Prepare a chart for publication</a></li><li><a href="present_and_distribute_charts.html">Present and publish charts</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="customize_anb.html">Customize Analyst's Notebook</a></li><li><a href="glossary.html">Glossary</a></li></ul></li><li><a href="anb_using.html">Using companion i2 software</a></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+<h1 class="title topictitle1" id="ariaid-title1">Analytical chart layouts</h1>
+
+<div class="body conbody"><p class="shortdesc">Chart layouts can reveal groups and patterns in chart data. On association charts, you
+can identify highly connected entities and groups of entities that are interlinked. On timeline
+charts, you can identify groups of events that occurred close together in time.</p>
+<section class="section"><h2 class="title sectiontitle">Identify highly connected entities</h2>
+<p class="p">The Peacock layout and Compact Peacock layout group an entity's connections around it on the
+chart. Highly connected entities form visible areas of activity on the chart. The areas of activity
+that are formed by the Compact Peacock layout are closer together, which can result in a smaller
+chart.</p></section>
+<section class="section"><h2 class="title sectiontitle">Identify groups of entities that are interlinked</h2>
+<p class="p">The Grouped and Circular layouts can identify groups of entities that are interlinked on an
+association chart. The Grouped layout visibly distinguishes several groups within a single network,
+whereas the Circular layout arranges all members of a network in a circle. Both layouts can identify
+discrete networks in chart data.</p>
+<p class="p">The Peacock and Compact Peacock layouts identify highly connected entities, which might be
+connected to each other. For example, these entities might be the ringleaders of a gang. When the
+areas of activity that are formed by the Peacock layout and Compact Peacock layout are separated on
+the charting surface, the interlinking of the ringleaders is visible.</p></section>
+<section class="section"><h2 class="title sectiontitle">Identify events that occurred close together in time</h2>
+<p class="p">The Grouped by Time layout identifies bursts of activity on a timeline chart. If the time
+interval between two events is below a specified threshold, the events are separated by a small gap
+of a specified size. A large gap separates each group of events. You can set the threshold value,
+the size of the small gap, and the size of the large gap.</p>
+<div class="note note note_note"><span class="note__title">Note:</span> <div class="note__body">The Grouped by Time layout only affects items that contain date and time information.</div></div></section>
+</div>
+<nav role="navigation" class="related-links"><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="analysts_notebook_welcome.html" title="Welcome to the i2 Analyst's Notebook documentation, where you can find information about how to use i2 Analyst's Notebook in your investigations.">Using i2 Analyst's Notebook</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

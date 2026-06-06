@@ -1,0 +1,105 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-us"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Analyst's Notebook can import data from spreadsheet files, XML files, and from any text file in which each line describes a similar but discrete piece of information. For most formats, you create an import specification to describe how the data is interpreted as entities and links on the chart surface. Some formats are recognized by Analyst's Notebook and the data is imported without a specification."><title>Import data formats</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="import_formats"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a><ul><li><a href="anb_licensing.html">Licensing information</a></li><li><a href="contacting_support.html">Contacting i2 Support</a></li><li><a href="anb_get_started.html">Getting started with Analyst's Notebook</a></li><li><a href="items.html">Analyst's Notebook data</a></li><li><a href="charts.html">Charts</a></li><li><a href="adding_information_to_a_chart.html">Add information to a chart</a><ul><li><a href="adding_items.html">Adding items</a></li><li><a href="adding_information_to_items.html">Adding information to items</a></li><li><a href="adding_a_label_to_the_chart.html">Adding a chart label</a></li><li><a href="import_data.html">Import data</a></li><li class="active"><a href="import_formats.html">Import data formats</a></li><li><a href="import_specifications.html">Importing with a specification</a></li><li><a href="importing_xml_files.html">Importing data in XML format</a></li></ul></li><li><a href="working_with_the_information_store.html">Working with i2 Analyze</a></li><li><a href="databases_and_datasources.html">Add data from data sources</a></li><li><a href="detect_and_resolve_duplicate_data.html">Detect and resolve duplicate data</a></li><li><a href="analytical_chart_layouts.html">Analytical chart layouts</a></li><li><a href="searching_your_chart.html">Search for information</a></li><li><a href="find_networks.html">Find networks</a></li><li><a href="highlight_items.html">Highlight chart items</a></li><li><a href="mapping_chart_items.html">Mapping chart items</a></li><li><a href="different_formats_for_coordinates.html">Supported coordinate formats</a></li><li><a href="listing_the_contents.html">List the contents of your chart</a></li><li><a href="statistical_views_of_chart_data.html">Statistical views of chart data</a></li><li><a href="time_wheel.html">Working with the Time Wheel</a></li><li><a href="activity_view_investigate.html">Investigate item activity</a></li><li><a href="about_conditional_formatting.html">Conditional formatting</a></li><li><a href="about_social_network_analysis.html">Social Network Analysis</a></li><li><a href="focus_on_items_of_interest.html">Focus on items of interest</a></li><li><a href="modify_item_appearance.html">Modify item appearance</a></li><li><a href="arrange_items.html">Arrange items</a></li><li><a href="prepare_chart_for_distribution.html">Prepare a chart for publication</a></li><li><a href="present_and_distribute_charts.html">Present and publish charts</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="customize_anb.html">Customize Analyst's Notebook</a></li><li><a href="glossary.html">Glossary</a></li></ul></li><li><a href="anb_using.html">Using companion i2 software</a></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+<h1 class="title topictitle1" id="ariaid-title1">Import data formats</h1>
+
+
+<div class="body conbody"><p class="shortdesc"><span class="ph">Analyst's Notebook</span> can import data from spreadsheet files, XML
+files, and from any text file in which each line describes a similar but discrete piece of
+information. For most formats, you create an import specification to describe how the data is
+interpreted as entities and links on the chart surface. Some formats are recognized by <span class="ph">Analyst's Notebook</span> and the data is imported without a
+specification.</p>
+<p class="p"><span class="ph">Analyst's Notebook</span> can import text and spreadsheet data in the following
+formats. To import data in any of these formats, you need to use an import specification to define
+the entities that are represented by the data and the links between those entities. An import
+specification might exist for the format you want to import, or you can create a new specification
+to interpret your data. You should convert XML data in to CSV or XLS format, or transform the data
+into ANX XML.</p>
+<table class="table"><caption></caption><colgroup><col><col></colgroup><thead class="thead">
+<tr class="row">
+<th class="entry" id="import_formats__entry__1">Format</th>
+<th class="entry" id="import_formats__entry__2">Description</th>
+</tr>
+</thead><tbody class="tbody">
+<tr class="row">
+<td class="entry" headers="import_formats__entry__1">Text files (<span class="ph filepath">.txt</span>,  <span class="ph filepath">.csv</span>,
+<span class="ph filepath">.tsv</span>)</td>
+<td class="entry" headers="import_formats__entry__2">
+<p class="p">In text files that are suitable for import, the lines of data have a consistent format. The data
+for one item is never broken across lines. Data can be separated by tabs or with a syntactical
+separator such as a comma. Some text file formats are predefined, for example a tab-separated value
+file (<span class="ph filepath">.tsv</span>) or a comma-separated value file (<span class="ph filepath">.csv</span>).</p>
+</td>
+</tr>
+<tr class="row">
+<td class="entry" headers="import_formats__entry__1">Clipboard</td>
+<td class="entry" headers="import_formats__entry__2"><span class="ph">Analyst's Notebook</span> can import text data from the Windows clipboard in any of the supported formats.</td>
+</tr>
+<tr class="row">
+<td class="entry" headers="import_formats__entry__1">Microsoft Excel spreadsheet file (<span class="ph filepath">.xls</span>, <span class="ph filepath">.xlsx</span>)</td>
+<td class="entry" headers="import_formats__entry__2"><span class="ph">Analyst's Notebook</span> interprets the rows and columns of a spreadsheet in the same way that it interprets the lines and separators of a text file.</td>
+</tr>
+</tbody></table>
+<div class="p">If the data is in an XML file format that is recognized by <span class="ph">Analyst's Notebook</span>, such as an Exchange file, an import specification is not
+necessary.<div class="note note note_note"><span class="note__title">Note:</span> <div class="note__body">Data imports from XML files cannot be used to create records in <span class="ph">i2 Analyze</span>.</div></div></div>
+<table class="table" id="import_formats__simpletable_khx_zpd_3fb"><caption></caption><colgroup><col><col></colgroup><thead class="thead">
+<tr class="row">
+<th class="entry" id="import_formats__simpletable_khx_zpd_3fb__entry__1">Format</th>
+<th class="entry" id="import_formats__simpletable_khx_zpd_3fb__entry__2">Description</th>
+</tr>
+</thead><tbody class="tbody">
+<tr class="row">
+<td class="entry" headers="import_formats__simpletable_khx_zpd_3fb__entry__1"><span class="ph">Analyst's Notebook</span> Exchange file
+(<span class="ph filepath">.anx</span>)</td>
+<td class="entry" headers="import_formats__simpletable_khx_zpd_3fb__entry__2">Exchange files contain a standardized XML representation of the data on an <span class="ph">Analyst's Notebook</span> chart.</td>
+</tr>
+</tbody></table>
+</div>
+<nav role="navigation" class="related-links"><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="adding_information_to_a_chart.html" title="To represent the information that you receive, you can add entities and links to your chart, then add information to chart items. Items can store information in properties such as identity and date and time, in attributes, and in cards.">Add information to a chart</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>

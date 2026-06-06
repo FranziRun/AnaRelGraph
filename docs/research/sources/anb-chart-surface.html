@@ -1,0 +1,50 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="The Analyst's Notebook chart surface is a live output of your i2 Insights analysis. As you import data into Insights, it is automatically standardized, normalized, and sent to the chart surface, where entities and the links between them are rendered as chart items. This means that relationships and patterns identified in your data become immediately visible on the chart without you having to manually build it."><title>Chart surface</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="i2-doc.css"></head><body id="chart-surface"><header role="banner"><div class="header">
+  <a href="/"><img src="/assets/images/i2.png" alt="i2 logo"></a>
+  <p>i2 Analyst's Notebook</p>
+  <div class="dropdown">
+    <button class="dropbtn">10.1.2<span class=version>Current</span></button>
+    <div class="dropdown-content" id="versions">
+      <a id="10.1.2" href="#">10.1.2<span class=version>Current</span></a><a id="10.1.1" href="#">10.1.1</a><a id="10.1.0" href="#">10.1.0</a><a id="10.0.2" href="#">10.0.2</a><a id="10.0.1" href="#">10.0.1</a><a id="10.0.0" href="#">10.0.0</a><a id="9.4.0" href="#">9.4.0</a>
+    </div>
+  </div>
+  <script type="text/javascript">
+    const thisVersion = window.location.href.match(/(\d+[.])+\d+|latest|main/)[0];
+    const button = document.getElementsByTagName("button")[0];
+    const versions = document.getElementById("versions");
+    for (link of versions.children) {
+      link.href = window.location.href.replace(thisVersion, link.id);
+    }
+    const buttonWidth = button.getBoundingClientRect().width;
+    versions.style.display = "block";
+    const dropDownWidth = versions.getBoundingClientRect().width;
+    versions.style.display = null;
+    if (Math.max(buttonWidth, dropDownWidth) == dropDownWidth) {
+      button.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+      versions.style.width = Math.ceil(dropDownWidth * 1.07) + "px";
+    } else {
+      versions.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+      button.style.width = Math.ceil(buttonWidth * 1.07) + "px";
+    }
+  </script>
+  <form action="../../search-results-anb.html" method="GET">
+    <input type="text" placeholder="Search..." name="search">
+    <button type="submit">
+      <svg viewBox="0 0 30 30">
+        <path d="M29 27.6L21.5 20a11 11 0 10-1.5 1.5l7.6 7.5 1.4-1.4zM4 13a9 9 0 1118 0 9 9 0 01-18 0z"></path>
+      </svg>
+    </button>
+  </form>
+</div></header><nav class="toc" role="navigation"><ul><li><a href="index.html">Understanding i2 Analyst's Notebook</a></li><li><a href="installing_anb.html">Installing i2 Analyst's Notebook</a></li><li><a href="analysts_notebook_welcome.html">Using i2 Analyst's Notebook</a></li><li><a href="anb_using.html">Using companion i2 software</a><ul><li><a href="welcome_to_analyst_s_notebook_esri__edition.html">Using i2 Analyst's Notebook Connector for Esri</a></li><li><a href="anb_insights_intro.html">i2 Insights</a><ul><li><a href="anb_insights_install.html">Installing i2 Insights</a></li><li><a href="anb_insights_index.html">Using i2 Insights</a><ul><li><a href="anb_insights_data_management.html">Data Management</a></li><li><a href="anb_insights_intelligence_view.html">Intelligence View</a></li><li><a href="anb_insights_maps.html">Maps</a></li><li><a href="anb_insights_info.html">Additional information</a><ul><li class="active"><a href="anb_insights_charts.html">Chart surface</a></li><li><a href="anb_insights_schema.html">The Insights schema</a></li><li><a href="anb_insights_att_example.html">Attribution example</a></li><li><a href="anb_insights_generic.html">Generic Template</a></li></ul></li></ul></li></ul></li><li><a href="anb_overwatch_intro.html">i2 Overwatch</a></li><li><a href="anb_overwatch_tile_server.html">Deploying a local map server</a></li><li><a href="welcome_to_analyst_s_notebook_esri__edition.html">Using i2 Analyst's Notebook Connector for Esri</a></li><li><a href="chart_reader_cr.html">Using Chart Reader</a></li></ul></li><li><a href="download_pdfs.html">Download PDFs</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1"><h1 class="title topictitle1" id="ariaid-title1">Chart surface</h1><div class="body"><p class="shortdesc">The Analyst's Notebook chart surface is a live output of your i2 Insights analysis. As you import data into Insights, it is automatically standardized, normalized, and sent to the chart surface, where entities and the links between them are rendered as chart items. This means that relationships and patterns identified in your data become immediately visible on the chart without you having to manually build it.</p><p class="p">The chart surface updates dynamically in response to selections you make in the other Insights panels. When you select a specific event or entity in the Intelligence View, the corresponding items are highlighted on the chart, allowing you to move fluidly between analytical views and the chart without losing context.</p><p class="p">Entities that you toggle on or off in the Entities view are also added to or removed from the chart surface accordingly, giving you precise control over which data points are represented. Any attributes you have associated with entities, such as a name or label, are carried through and displayed on the chart items, making the chart easier to read and interpret.</p><br><img class="image" src="images/ins_chart.png" alt="Chart surface"><br></div><nav role="navigation" class="related-links"><div class="familylinks"><div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="anb_insights_info.html" title="This section provides additional information about i2 Insights and examples where appropriate.">Additional information</a></div></div></nav></article></main><footer role="contentinfo"><div class="footer">
+  <br>
+  <hr>
+  <p class="copyright">© N. Harris Computer Corporation.</p>
+  <div class="footer-links">
+    <p>Stay up to date</p>
+    <p><a href="https://i2group.com" target="_blank">i2group.com</a></p>
+    <p><a href="https://i2group.com/subscribe" target="_blank">Newsletter</a></p>
+    <p><a href="https://support.i2group.com/s/" target="_blank">Knowledgebase</a></p>
+    <p><a href="https://i2group.com/contact" target="_blank">Contact us</a></p>
+  </div>
+</div></footer></body></html>
